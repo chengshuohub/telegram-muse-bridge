@@ -4,6 +4,23 @@
 
 它只能收到发给机器人本人的私聊，看不到你账号里的其他聊天、联系人和群聊。
 
+## 别人怎么用这个项目
+
+**最简单的方式**：把这个仓库链接发给你的 Muse，说一句「按这个仓库的 AGENTS.md 把 Telegram 桥部署好」。仓库根目录的 `AGENTS.md` 就是写给 Muse 的部署指令，它会一步步带你建机器人、录 token、装文件、绑主人，你只需要配合扫码式的操作（建机器人、在安全页面填 token、发绑定码）。
+
+**自己动手**：照 `docs/DEPLOYMENT.md` 完整手册走一遍，含原理图、每一步的验证方法和排障表。
+
+仓库里有什么：
+
+- `AGENTS.md` — 给部署 Muse 的指令（安全红线 + 7 步部署 + 运维）
+- `docs/DEPLOYMENT.md` — 完整部署手册（原理、验证、排障、卸载）
+- `install.sh` — 一键安装/更新脚本（装文件、建目录、语法检查，不碰 token）
+- `tg.py` — 桥客户端
+- `hooks/telegram-watch.sh` — hook 长轮询脚本
+- `hooks/worker-prompt.md` — worker 契约全文
+- `hooks/hook-definition.example.json` — hook 创建参数模板
+- `connector.example.json` — token 连接器注册参数
+
 ## 工作原理
 
 ```

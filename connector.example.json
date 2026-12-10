@@ -1,0 +1,1 @@
+{"_comment":"Muse 调用 credentials.request_api_access 时原样使用这些参数。token 由用户在返回的安全页面里填写，绝不要让用户把 token 发到聊天里，也不要把 token 写进任何文件。placement 的 /bot{} 表示 Telegram 把 token 放在 URL 路径中：https://api.telegram.org/bot<token>/<方法>。","api_hosts":["api.telegram.org"],"auth_scheme":"api_key","placement":"url_path_segment:/bot{}","provider":"telegram"}
